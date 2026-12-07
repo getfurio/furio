@@ -28718,7 +28718,7 @@ var package_default = {
     "@getfurio/core": "workspace:*",
     "@getfurio/schema": "workspace:*",
     "@getfurio/site": "workspace:*",
-    isbot: "^5.2.3"
+    isbot: "^5.2.5"
   },
   exports: {
     ".": {
